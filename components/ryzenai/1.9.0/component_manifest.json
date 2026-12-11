@@ -1,0 +1,21 @@
+﻿{
+    "component_type":  "ryzenai-sdk",
+    "version":  "1.9.0",
+    "sdk_dir":  "components/ryzenai/1.9.0/sdk",
+    "source_sdk_dir":  "components/ryzenai/1.9.0/sdk",
+    "mode":  "github_runtime_copy",
+    "copied_entries":  [
+                           "LLM",
+                           "deployment/DirectML.dll",
+                           "deployment/onnxruntime-genai.dll",
+                           "deployment/onnxruntime.dll",
+                           "deployment/onnxruntime_providers_ryzenai.dll",
+                           "deployment/onnxruntime_providers_shared.dll",
+                           "deployment/ryzen_mm.dll"
+                       ],
+    "skipped_large_dlls":  [
+                               "components/ryzenai/1.9.0/sdk/deployment/dyn_bins.dll (1291.1 MB)",
+                               "components/ryzenai/1.9.0/sdk/deployment/dyn_dispatch_core.dll (161.8 MB)"
+                           ],
+    "imported_at":  "2026-12-11T17:44:27.0376841+08:00"
+}

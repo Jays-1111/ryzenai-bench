@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RyzenAI 进展汇报</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #667085;
+      --line: #d7dce3;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --good: #15803d;
+      --warn: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .page { max-width: 1180px; margin: 0 auto; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1, h2, h3 { margin: 0 0 12px; line-height: 1.25; }
+    h1 { font-size: 30px; }
+    h2 { font-size: 22px; margin-top: 28px; }
+    h3 { font-size: 16px; }
+    p { margin: 0 0 12px; }
+    .muted { color: var(--muted); }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      margin-right: 8px;
+    }
+    .grid { display: grid; gap: 16px; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .stat strong { display: block; font-size: 24px; color: var(--accent); }
+    .stat span { color: var(--muted); font-size: 13px; }
+    .section-title {
+      font-size: 13px;
+      color: var(--accent);
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin: 6px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: #f2f4f7; font-size: 13px; }
+    tr:last-child td { border-bottom: 0; }
+    .flow {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      overflow-x: auto;
+    }
+    .flow img {
+      display: block;
+      width: 100%;
+      max-width: 1080px;
+      height: auto;
+      margin: 0 auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .flow svg { display: none; }
+    .quote {
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      background: var(--accent-soft);
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+    @media (max-width: 860px) {
+      body { padding: 18px; }
+      .grid-2, .grid-4 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <span class="pill">进展汇报</span>
+      <span class="pill">RyzenAI</span>
+      <h1>RyzenAI NPU性能数据看板与 LLM 自动化测试进展</h1>
+      <p class="muted">汇报主线：先把人工性能数据沉淀成可视化资产，再通过自动化测试形成稳定、可复现、可导出的性能数据闭环，为内部开发和外部 ISV 模型选型提供工具支持。</p>
+    </section>
+
+    <section class="grid grid-4">
+      <div class="card stat"><strong>2</strong><span>重点 workflow</span></div>
+      <div class="card stat"><strong>1.5 / 1.6 / 1.7</strong><span>已纳入人工性能数据</span></div>
+      <div class="card stat"><strong>LLM / VLM</strong><span>自动化测试目标</span></div>
+      <div class="card stat"><strong>CSV / JSON</strong><span>标准数据交换格式</span></div>
+    </section>
+
+    <h2>一、整体目标与关系图</h2>
+    <section class="flow">
+      <img src="./ryzenai_progress_flow.svg" alt="RyzenAI NPU性能数据看板与LLM自动化测试关系图">
+      <svg width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-label="RyzenAI数据与测试闭环">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"></path>
+          </marker>
+        </defs>
+        <rect x="20" y="40" width="230" height="80" rx="12" fill="#eff6ff" stroke="#2563eb"></rect>
+        <text x="135" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">人工测试数据</text>
+        <text x="135" y="98" text-anchor="middle" font-size="13" fill="#667085">RyzenAI 1.5 / 1.6 / 1.7</text>
+
+        <rect x="425" y="40" width="230" height="80" rx="12" fill="#ffffff" stroke="#d7dce3"></rect>
+        <text x="540" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">标准性能数据 Schema</text>
+        <text x="540" y="98" text-anchor="middle" font-size="13" fill="#667085">CSV / JSON / 可追溯</text>
+
+        <rect x="830" y="40" width="230" height="80" rx="12" fill="#eff6ff" stroke="#2563eb"></rect>
+        <text x="945" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">NPU性能数据看板</text>
+        <text x="945" y="98" text-anchor="middle" font-size="13" fill="#667085">筛选 / 对比 / 导出 / AI查询</text>
+
+        <rect x="20" y="180" width="230" height="80" rx="12" fill="#ffffff" stroke="#d7dce3"></rect>
+        <text x="135" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">设备与SDK验证</text>
+        <text x="135" y="238" text-anchor="middle" font-size="13" fill="#667085">环境检查 / 安装检测</text>
+
+        <rect x="425" y="180" width="230" height="80" rx="12" fill="#ffffff" stroke="#d7dce3"></rect>
+        <text x="540" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">LLM/VLM自动化测试</text>
+        <text x="540" y="238" text-anchor="middle" font-size="13" fill="#667085">模型下载 / Runner / Artifact</text>
+
+        <rect x="830" y="180" width="230" height="80" rx="12" fill="#ffffff" stroke="#d7dce3"></rect>
+        <text x="945" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">ISV模型选型支持</text>
+        <text x="945" y="238" text-anchor="middle" font-size="13" fill="#667085">内部验证 / 客户报告</text>
+
+        <line x1="250" y1="80" x2="420" y2="80" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"></line>
+        <line x1="655" y1="80" x2="825" y2="80" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"></line>
+        <line x1="250" y1="220" x2="420" y2="220" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"></line>
+        <line x1="655" y1="220" x2="825" y2="220" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"></line>
+        <line x1="540" y1="180" x2="540" y2="125" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"></line>
+      </svg>
+    </section>
+
+    <h2>二、Workflow 1：RyzenAI NPU性能数据看板</h2>
+    <section class="grid grid-2">
+      <div class="card">
+        <div class="section-title">Status</div>
+        <ul>
+          <li>使用 AI 构建了 RyzenAI NPU 性能数据看板，将 RyzenAI 1.5、1.6、1.7 的人工测试性能数据转化为可视化看板。</li>
+          <li>已提供筛选、对比、导出等功能，方便内部开发者和外部 ISV 进行模型选型。</li>
+          <li>内部集成 AI 助手功能，可接入云端模型和本地部署模型；可接入 Lemonade，使用 AMD AIPC 本地算例完成性能查询任务。</li>
+          <li>实验性接入 OpenClaw，并探索通过飞书实现远程性能查询。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="section-title">Issues</div>
+        <ul>
+          <li>当前数据主要来自人工测试，更新频率和数据一致性仍依赖人工维护。</li>
+          <li>看板当前使用自身数据结构，需要和自动化测试平台建立稳定的数据接口。</li>
+          <li>AI 查询能力已经打通实验链路，但面向正式使用还需要权限、稳定性和数据准确性校验。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="section-title">Plans</div>
+        <ul>
+          <li>接入标准性能数据 Schema v1，使人工录入和自动化测试输出都能进入同一个看板。</li>
+          <li>优化性能结果展示，增强模型选型、客户报告和数据导出能力。</li>
+          <li>继续验证 AI 助手、Lemonade 本地模型和飞书远程查询的实用性。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="section-title">一句话总结</div>
+        <div class="quote">已经把分散的人工性能数据沉淀为可视化资产，并初步具备模型选型、数据查询和 AI 辅助分析能力。</div>
+      </div>
+    </section>
+
+    <h2>三、Workflow 2：RyzenAI software LLM自动化测试</h2>
+    <section class="grid grid-2">
+      <div class="card">
+        <div class="section-title">Status</div>
+        <ul>
+          <li>目标是提高人工测试效率，简化测试流程，并与 NPU 性能数据看板配合，为 ISV 大模型选型提供更好的工具。</li>
+          <li>已将环境和设备验证、SDK 安装检测、模型下载进行统一，并通过当前项目提供一键式测试入口。</li>
+          <li>基于实际 SDK 和 runner 情况，自动化组织 LLM/VLM 依赖的性能测试流程、可执行文件和依赖库。</li>
+          <li>已支持在网页上点击触发测试，并沉淀任务状态、stdout/stderr、flow log、历史结果和标准 CSV/JSON 导出。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="section-title">Issues</div>
+        <ul>
+          <li>不同 SDK 版本、不同模型类型和不同 runner 的兼容性仍需要更多真实设备验证。</li>
+          <li>自动化链路涉及设备、SDK、模型、runner、日志和结果解析，出错时需要更清晰的实时执行流程展示。</li>
+          <li>自动测试结果与客户可见报告之间还需要人工审核、发布标记和数据治理流程。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="section-title">Plans</div>
+        <ul>
+          <li>提供实时执行流程显示和完整 log 日志能力，便于复现和 debug 整个流程中出现的问题。</li>
+          <li>优化性能数据结果显示，探索 NPU 性能数据看板和自动化测试工具之间的闭环结合。</li>
+          <li>完善 raw attempt、summary、customer report 三层数据管理，支持内部调试和客户报告两种场景。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="section-title">一句话总结</div>
+        <div class="quote">正在把人工测试步骤产品化为“一键测试 + 可追溯日志 + 标准数据导出”的自动化平台。</div>
+      </div>
+    </section>
+
+    <h2>四、汇报用简版表述</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Workflow</th>
+          <th>Status</th>
+          <th>Issues</th>
+          <th>Plans</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>RyzenAI NPU性能数据看板</td>
+          <td>已将 1.5/1.6/1.7 人工测试数据可视化，支持筛选、对比、导出和 AI 查询。</td>
+          <td>数据仍主要依赖人工维护，需要和自动化测试建立稳定接口。</td>
+          <td>接入标准 CSV/JSON 数据，优化模型选型和客户报告能力。</td>
+        </tr>
+        <tr>
+          <td>RyzenAI software LLM自动化测试</td>
+          <td>已统一环境验证、SDK 检测、模型下载、LLM/VLM 测试和历史结果导出。</td>
+          <td>跨 SDK、模型、runner 的兼容性和失败复现体验仍需增强。</td>
+          <td>增加实时执行流程和 flow log，和 NPU 性能看板形成数据闭环。</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

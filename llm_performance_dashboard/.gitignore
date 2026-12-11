@@ -1,0 +1,50 @@
+# 敏感文件 - 包含 API Key
+test_models.py
+test_all_endpoints.py
+test_all_endpoints copy.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+
+# 环境
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.log
+*.tmp
+*.temp
+
+# Node.js (如果有)
+node_modules/
+npm-debug.log
+
+# 备份
+*.bak
+*.backup

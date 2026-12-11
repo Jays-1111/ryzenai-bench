@@ -1,0 +1,20 @@
+[
+  {
+    "name": "oga-chat-short-smoke",
+    "runner": "model_chat",
+    "prompt_file": "prompts/amd_genai_prompt.txt",
+    "prompt_tokens": 128,
+    "output_tokens": 64,
+    "repeats": 1,
+    "warmups": 1
+  },
+  {
+    "name": "oga-benchmark-short-smoke",
+    "runner": "model_benchmark",
+    "prompt_file": "prompts/amd_genai_prompt.txt",
+    "prompt_tokens": 128,
+    "output_tokens": 64,
+    "repeats": 1,
+    "warmups": 1
+  }
+]

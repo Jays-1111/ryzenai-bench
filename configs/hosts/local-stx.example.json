@@ -1,0 +1,9 @@
+{
+  "name": "local-stx",
+  "os_family": "windows",
+  "apu_type": "STX",
+  "os_build": null,
+  "npu_driver": null,
+  "gpu_driver": null,
+  "power_mode": "Best Performance"
+}

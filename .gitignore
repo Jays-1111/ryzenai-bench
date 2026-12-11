@@ -1,0 +1,40 @@
+﻿# Local Python / caches
+.venv/
+python_env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Local secrets / editor
+.env
+.env.*
+.idea/
+.vscode/
+*.swp
+
+# Heavy local artifacts (never commit)
+models/ryzenai/**/
+!models/ryzenai/*/catalog.json
+!models/ryzenai/*/catalog.md
+outputs/**
+!outputs/.gitkeep
+dist/
+_sdk190_extract/
+*.zip
+*.msi
+*.7z
+
+# Installer binaries (keep README only)
+installers/ryzenai/**/*
+!installers/README.md
+!installers/ryzenai/
+
+# Oversized runtime DLLs (fetch via import_sdk.ps1)
+components/ryzenai/**/deployment/dyn_bins.dll
+components/ryzenai/**/deployment/dyn_dispatch_core.dll
+
+# OS junk
+Thumbs.db
+Desktop.ini

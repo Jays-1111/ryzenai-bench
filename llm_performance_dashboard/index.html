@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMD Ryzen AI LLM NPU性能数据可视化</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 登录检查脚本 -->
+    <script>
+        (function() {
+            const session = sessionStorage.getItem('llm_dashboard_auth');
+            if (!session) {
+                window.location.href = 'login.html';
+                return;
+            }
+            const data = JSON.parse(session);
+            // 检查是否过期（24小时）
+            if (Date.now() - data.timestamp > 24 * 60 * 60 * 1000) {
+                sessionStorage.removeItem('llm_dashboard_auth');
+                window.location.href = 'login.html';
+            }
+        })();
+    </script>
+    
+    <div class="container">
+        <header class="header">
+            <div class="header-top">
+                <div class="header-spacer"></div>
+                <h1>🚀 AMD Ryzen AI LLM 性能测试数据</h1>
+                <button id="logoutBtn" class="logout-btn">退出登录</button>
+            </div>
+            <p class="subtitle">NPU + Hybrid 模式性能数据可视化仪表盘 | 基于OGA Test真实数据</p>
+            <div id="dataStatus" class="status-info">正在加载数据...</div>
+        </header>
+
+        <!-- 筛选面板 -->
+        <section class="filter-panel">
+            <h3>📊 数据筛选</h3>
+            <div class="filter-grid">
+                <div class="filter-item mode-filter">
+                    <label>运行模式</label>
+                    <div class="mode-checkboxes">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="modeNPU" checked>
+                            <span class="mode-badge npu">NPU</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="modeHybrid" checked>
+                            <span class="mode-badge hybrid">Hybrid</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="filter-item">
+                    <label>模型选择</label>
+                    <select id="modelFilter" multiple size="4"></select>
+                </div>
+                <div class="filter-item">
+                    <label>平台选择</label>
+                    <select id="platformFilter" multiple size="3"></select>
+                </div>
+                <div class="filter-item">
+                    <label>版本选择</label>
+                    <select id="versionFilter" multiple size="3"></select>
+                </div>
+                <div class="filter-actions">
+                    <button id="applyFilters" class="btn btn-primary">应用筛选</button>
+                    <button id="resetFilters" class="btn btn-secondary">重置</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 概览卡片 -->
+        <section class="overview-cards">
+            <div class="card">
+                <div class="card-icon">🤖</div>
+                <div class="card-content">
+                    <div class="card-value" id="totalModels">0</div>
+                    <div class="card-label">测试模型数</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <div class="card-content">
+                    <div class="card-value" id="avgTokenSpeed">0 t/s</div>
+                    <div class="card-label">平均Token速度</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">⏱️</div>
+                <div class="card-content">
+                    <div class="card-value" id="avgTTFT">0 s</div>
+                    <div class="card-label">平均首Token时间</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">💾</div>
+                <div class="card-content">
+                    <div class="card-value" id="avgMemory">0 GB</div>
+                    <div class="card-label">平均内存占用</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 图表区域 -->
+        <section class="charts-section">
+            <div class="chart-config-panel">
+                <h3>📊 图表配置 (选择平台和Prompt/Output配置进行对比)</h3>
+                <div class="chart-config-row">
+                    <div class="config-item">
+                        <label>平台:</label>
+                        <select id="chartPlatformSelect"></select>
+                    </div>
+                    <div class="config-item">
+                        <label>Prompt长度:</label>
+                        <select id="chartPromptSelect"></select>
+                    </div>
+                    <div class="config-item">
+                        <label>Output长度:</label>
+                        <select id="chartOutputSelect"></select>
+                    </div>
+                </div>
+                <div class="config-info" id="chartConfigInfo">当前配置: 平台=Strix Point, Prompt=128, Output=128</div>
+                <p class="config-tip">💡 提示: 图表显示的是选定平台和配置下各模型的实际数据。您可以在下方详细表格中通过搜索相同的平台、Prompt、Output值来验证数据。</p>
+            </div>
+            <div class="chart-box">
+                <h3>⚡ Token生成速度对比 (t/s)</h3>
+                <div id="tokenSpeedChart" class="chart-container"></div>
+            </div>
+            <div class="chart-box">
+                <h3>⏱️ 首Token时间对比 (s)</h3>
+                <div id="ttftChart" class="chart-container"></div>
+            </div>
+            <div class="chart-box">
+                <h3>🔄 端到端时间对比 (s)</h3>
+                <div id="e2eChart" class="chart-container"></div>
+            </div>
+            <div class="chart-box">
+                <h3>💾 内存占用对比 (GB)</h3>
+                <div id="memoryChart" class="chart-container"></div>
+            </div>
+        </section>
+
+        <!-- 准确率图表 (预留，数据完善后启用)
+        <section class="accuracy-section">
+            <div class="chart-box full-width">
+                <h3>📈 MMLU准确率对比</h3>
+                <div id="accuracyChart" class="chart-container"></div>
+            </div>
+        </section>
+        -->
+
+        <!-- 数据表格 -->
+        <section class="table-section">
+            <div class="table-header">
+                <h3>📋 详细数据表格</h3>
+                <div class="table-controls">
+                    <input type="text" id="searchInput" placeholder="搜索模型名称..." class="search-input">
+                    <button id="exportCSV" class="btn btn-secondary">导出CSV</button>
+                </div>
+            </div>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>模型名称</th>
+                            <th>模式</th>
+                            <th>平台</th>
+                            <th>版本</th>
+                            <th>Prompt</th>
+                            <th>Output</th>
+                            <th>TTFT(s)</th>
+                            <th>Token/s</th>
+                            <th>E2E(s)</th>
+                            <th>内存(GB)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dataTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- AI 助手聊天 -->
+        <section class="ai-chat-section">
+            <h3>🤖 AI 数据助手</h3>
+            <p class="ai-tip">问我任何关于模型性能的问题，例如："Qwen2.5-7B 的性能怎么样？" 或 "哪个模型的Token速度最快？"</p>
+            
+            <!-- API Key 配置 (本地测试用) -->
+            <div class="api-config-panel" id="apiConfigPanel">
+                <div class="api-config-header">
+                    <span>🔑 API 配置</span>
+                    <button type="button" class="toggle-btn" id="toggleApiConfig">展开</button>
+                </div>
+                <div class="api-config-body" id="apiConfigBody" style="display: none;">
+                    <p class="api-config-tip">本地测试时需要输入 API Key。部署到 Netlify 后会自动使用环境变量。</p>
+                    
+                    <!-- 推荐提示 -->
+                    <div class="api-recommendation">
+                        <div class="recommendation-badge">✅ 已验证可用</div>
+                        <p><strong>MiniMax</strong> - 第三方云服务，已验证，需要 MiniMax API Key</p>
+                        <p><strong>Lemonade</strong> - 本地 NPU 推理服务，已验证，无需 API Key</p>
+                    </div>
+                    
+                    <!-- API Key 输入 -->
+                    <div class="api-input-row">
+                        <input type="password" id="apiKeyInput" placeholder="输入 AMD API Key..." class="api-key-input" />
+                        <button type="button" id="saveApiKey" class="btn btn-secondary">保存</button>
+                        <button type="button" id="clearApiKey" class="btn btn-secondary">清除</button>
+                    </div>
+                    
+                    <!-- 端点选择 -->
+                    <div class="api-endpoint-row">
+                        <label for="endpointSelect">🌐 API 端点:</label>
+                        <select id="endpointSelect" class="endpoint-select">
+                            <optgroup label="☁️ AMD 云服务 (需要 AMD API Key)">
+                                <option value="amd-openai">AMD - Azure OpenAI (GPT-4/5, O3, Gemini)</option>
+                                <option value="amd-anthropic">AMD - Anthropic Claude (Sonnet, Haiku)</option>
+                                <option value="amd-onprem">AMD - On-Prem (Llama, DeepSeek, GPT-oss)</option>
+                            </optgroup>
+                            <optgroup label="🌍 第三方 API (需要各自的 API Key)">
+                                <option value="minimax">✅ MiniMax (已验证可用)</option>
+                                <option value="openai-official">OpenAI 官方</option>
+                                <option value="zhipu">智谱 GLM</option>
+                                <option value="moonshot">月之暗面 Kimi</option>
+                                <option value="deepseek">DeepSeek</option>
+                                <option value="qwen">通义千问</option>
+                                <option value="siliconflow">硅基流动</option>
+                            </optgroup>
+                            <optgroup label="🏠 本地服务 (无需 API Key)">
+                                <option value="lemonade">✅ Lemonade (本地 NPU，已验证)</option>
+                                <option value="ollama">Ollama</option>
+                                <option value="llamacpp">llama.cpp Server</option>
+                                <option value="custom">自定义服务</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    
+                    <!-- 自定义服务 URL (本地服务时显示) -->
+                    <div class="api-custom-url-row" id="customUrlRow" style="display: none;">
+                        <label for="customUrlInput">📍 服务地址:</label>
+                        <input type="text" id="customUrlInput" class="custom-url-input" placeholder="http://localhost:8000/v1/chat/completions" />
+                        <button type="button" id="saveCustomUrl" class="btn btn-secondary btn-sm">保存</button>
+                        <button type="button" id="testConnection" class="btn btn-secondary btn-sm">测试连接</button>
+                    </div>
+                    
+                    <!-- 模型选择 -->
+                    <div class="api-model-row">
+                        <label for="modelSelect">🤖 选择模型:</label>
+                        <select id="modelSelect" class="model-select"></select>
+                    </div>
+                    
+                    <!-- 自定义模型输入 -->
+                    <div class="api-custom-model-row">
+                        <label for="modelInput">或输入自定义模型:</label>
+                        <input type="text" id="modelInput" class="model-input" placeholder="输入模型名称..." />
+                        <button type="button" id="saveModel" class="btn btn-secondary btn-sm">应用</button>
+                    </div>
+                    
+                    <div class="api-status" id="apiStatus">
+                        <span id="apiModeIndicator">模式: 检测中...</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-container" id="chatContainer">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="chat-message assistant">
+                        <div class="message-content">👋 您好！我是 AMD Ryzen AI LLM 性能数据助手。我可以帮您查询和分析模型性能数据。请问有什么可以帮您的？</div>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chatInput" placeholder="输入您的问题..." class="chat-input" />
+                    <button id="sendBtn" class="btn btn-primary chat-send-btn">发送</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 模型对比 -->
+        <section class="compare-section">
+            <h3>🔍 模型详细对比</h3>
+            <p class="compare-tip">支持跨版本、跨模式对比 - 先选择基础模型，再选择各自的版本/模式</p>
+            
+            <div class="compare-config">
+                <!-- 模型A配置 -->
+                <div class="compare-model-box">
+                    <div class="model-box-header">📦 模型 A</div>
+                    <div class="model-config-grid">
+                        <div class="config-field">
+                            <label>基础模型</label>
+                            <select id="compareBaseModel1"><option value="">选择模型</option></select>
+                        </div>
+                        <div class="config-field">
+                            <label>模式</label>
+                            <select id="compareMode1"><option value="">自动</option></select>
+                        </div>
+                        <div class="config-field">
+                            <label>版本</label>
+                            <select id="compareVersion1"><option value="">自动</option></select>
+                        </div>
+                    </div>
+                    <div class="model-actual" id="actualModel1">实际模型: 未选择</div>
+                </div>
+                
+                <div class="compare-vs-center">
+                    <span class="vs-badge">VS</span>
+                </div>
+                
+                <!-- 模型B配置 -->
+                <div class="compare-model-box">
+                    <div class="model-box-header">📦 模型 B</div>
+                    <div class="model-config-grid">
+                        <div class="config-field">
+                            <label>基础模型</label>
+                            <select id="compareBaseModel2"><option value="">选择模型</option></select>
+                        </div>
+                        <div class="config-field">
+                            <label>模式</label>
+                            <select id="compareMode2"><option value="">自动</option></select>
+                        </div>
+                        <div class="config-field">
+                            <label>版本</label>
+                            <select id="compareVersion2"><option value="">自动</option></select>
+                        </div>
+                    </div>
+                    <div class="model-actual" id="actualModel2">实际模型: 未选择</div>
+                </div>
+            </div>
+            
+            <!-- 共享配置 -->
+            <div class="compare-shared-config">
+                <span class="shared-label">共享配置:</span>
+                <div class="option-item">
+                    <label>平台</label>
+                    <select id="comparePlatform"></select>
+                </div>
+                <div class="option-item">
+                    <label>Prompt</label>
+                    <select id="comparePrompt"></select>
+                </div>
+                <div class="option-item">
+                    <label>Output</label>
+                    <select id="compareOutput"></select>
+                </div>
+                <button id="compareBtn" class="btn btn-primary">对比</button>
+            </div>
+            
+            <div id="comparisonResult" class="comparison-result"></div>
+        </section>
+
+        <footer class="footer">
+            <p>AMD Ryzen AI LLM NPU性能测试数据可视化工具 | 数据来源: OGA Test</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

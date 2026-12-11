@@ -1,0 +1,6 @@
+# Model download dependencies for the dashboard.
+# Install into the same Python that runs the tests (ryzen-ai-1.8.0 or ryzen-ai-1.7.1).
+# Versions below are the set that downloads models on the reference machine (Python 3.12).
+huggingface_hub==0.36.2
+tokenizers==0.22.2
+hf_xet==1.6.0

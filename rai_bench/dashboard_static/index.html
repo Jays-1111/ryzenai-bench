@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RyzenAI OGA Benchmark Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow" id="activeSdkLabel">RyzenAI SDK Automation</p>
+        <h1>Live Test Dashboard</h1>
+        <p class="muted">先下载模型到本地目录，确认已下载后再单独点击测试；启动窗口会同步显示完整流程。</p>
+      </div>
+      <button id="refreshEnv" class="secondary">Refresh Environment</button>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Device and SDK Check</h2>
+        <div id="envStatus" class="status">Loading...</div>
+        <div id="envChecks" class="checks"></div>
+      </article>
+
+      <article class="card">
+        <h2>Start Test</h2>
+        <label>
+          Model repo or Hugging Face URL
+          <input id="modelInput" value="amd/Qwen2.5_3B_Instruct_rai_1.7.1_npu_4K">
+        </label>
+        <div class="row">
+          <label>
+            SDK
+            <select id="sdkVersion">
+              <option value="1.7.1">1.7.1</option>
+              <option value="1.8.0">1.8.0</option>
+              <option value="1.9.0">1.9.0</option>
+            </select>
+          </label>
+          <label>
+            Test Type
+            <select id="testKind">
+              <option value="auto_functional">Functional Test</option>
+              <option value="auto_performance">Performance Test</option>
+              <option value="manual">Manual Runner</option>
+            </select>
+          </label>
+          <label>
+            Runner
+            <select id="runner">
+              <option value="model_chat">model_chat</option>
+              <option value="model_benchmark">model_benchmark</option>
+              <option value="vlm_run">vlm_run</option>
+              <option value="vlm_benchmark">vlm_benchmark</option>
+            </select>
+          </label>
+          <label>
+            Profile
+            <select id="testProfile">
+              <option value="custom" selected>custom</option>
+              <option value="debug">debug：1K/128/r1/w1</option>
+              <option value="standard">standard：1K/128/r5/w1</option>
+              <option value="long-context">long-context：16K/128/r3/w1</option>
+            </select>
+          </label>
+          <label>
+            Prompt
+            <input id="promptTokens" type="number" value="128" min="0">
+          </label>
+          <label>
+            Output
+            <input id="outputTokens" type="number" value="32" min="1">
+          </label>
+          <label>
+            Repeats(-r)
+            <input id="repeats" type="number" value="5" min="1">
+          </label>
+          <label>
+            Warmups(-w)
+            <input id="warmups" type="number" value="1" min="0">
+          </label>
+        </div>
+        <div class="token-groups">
+          <div class="section-label">本次参数组（单模型测试 / 批量测试共用）</div>
+          <p class="muted">点长度芯片加入或取消；也可用上方 Prompt 自定义后点“加入当前”。空列表时只测上方这一组。</p>
+          <div class="token-group-chips" id="tokenGroupChips">
+            <button class="token-chip quick-token-group" type="button" data-prompt="1024">1K</button>
+            <button class="token-chip quick-token-group" type="button" data-prompt="2048">2K</button>
+            <button class="token-chip quick-token-group" type="button" data-prompt="4096">4K</button>
+            <button class="token-chip quick-token-group" type="button" data-prompt="8192">8K</button>
+            <button class="token-chip quick-token-group" type="button" data-prompt="16000">16K</button>
+            <button id="addTokenGroup" class="token-chip secondary" type="button">加入当前</button>
+            <button id="clearTokenGroups" class="token-chip secondary" type="button">清空</button>
+          </div>
+          <div id="customTokenGroupList" class="token-group-list"></div>
+          <p id="tokenGroupSummary" class="token-group-summary">将测试 1 组参数。</p>
+        </div>
+        <div id="vlmInputs" class="vlm-inputs">
+          <label>
+            VLM Image Path
+            <input id="imageFile" placeholder="e.g. assets/vlm/images/sample.jpg">
+          </label>
+          <label>
+            Upload Local Image
+            <input id="imageUpload" type="file" accept="image/*">
+          </label>
+          <label>
+            VLM Text Prompt
+            <input id="promptText" value="Describe this image.">
+          </label>
+          <label>
+            Fill image path after upload
+            <button id="uploadImage" type="button" class="secondary">Upload Image</button>
+          </label>
+        </div>
+        <p id="uploadMessage" class="muted"></p>
+        <div id="modelDownloadStatus" class="model-download-status muted">选择模型后显示下载路径与状态。</div>
+        <div class="actions dual-actions">
+          <button id="startDownload" class="secondary" type="button">下载模型</button>
+          <button id="startRun" type="button">开始测试</button>
+        </div>
+        <p id="formMessage" class="muted"></p>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <div>
+          <h2>SDK Version Management</h2>
+          <p class="muted">Detect installed RyzenAI SDKs, runner capabilities, and local installers.</p>
+        </div>
+        <button id="refreshSdks" class="secondary">Refresh SDKs</button>
+      </div>
+      <div id="sdkList" class="runs"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <div>
+          <h2>Model Catalog</h2>
+          <p id="modelSummary" class="muted">Loading models from the selected RyzenAI catalog...</p>
+        </div>
+        <button id="refreshModels" class="secondary">Refresh Models</button>
+      </div>
+      <div class="actions">
+        <button id="selectNpu4k" class="secondary">Select All NPU 4K</button>
+        <button id="selectNpu16k" class="secondary">Select All NPU 16K</button>
+        <button id="selectAllNpu" class="secondary">Select All Testable NPU</button>
+        <button id="clearSelection" class="secondary">Clear Selection</button>
+      </div>
+      <div class="row filters">
+        <label>
+          Model Type
+          <select id="modelTypeFilter">
+            <option value="">All</option>
+            <option value="llm">LLM</option>
+            <option value="vlm">VLM</option>
+          </select>
+        </label>
+        <label>
+          Download Status
+          <select id="downloadedFilter">
+            <option value="">All</option>
+            <option value="downloaded">Downloaded</option>
+            <option value="missing">Missing</option>
+          </select>
+        </label>
+        <label>
+          Testability
+          <select id="testableFilter">
+            <option value="">All</option>
+            <option value="testable">Testable</option>
+            <option value="blocked">Blocked</option>
+          </select>
+        </label>
+        <label>
+          Keyword
+          <input id="modelSearch" placeholder="repo / collection / runner">
+        </label>
+        <label>
+          每页
+          <select id="modelPageSize">
+            <option value="10">10</option>
+            <option value="20" selected>20</option>
+            <option value="50">50</option>
+          </select>
+        </label>
+      </div>
+      <p id="selectedCount" class="summary">已选 0 个模型</p>
+      <p id="batchTokenHint" class="token-group-summary">批量测试将使用上方参数组。</p>
+      <div class="actions dual-actions">
+        <button id="startBatchDownload" class="secondary" type="button">下载选中模型 (0)</button>
+        <button id="startBatch" type="button">测试选中模型 (0)</button>
+      </div>
+      <p id="batchMessage" class="muted"></p>
+      <div id="batchSummary" class="summary"></div>
+      <div id="modelList" class="model-list"></div>
+      <div class="pager" id="modelPager">
+        <button id="modelPrevPage" class="secondary" type="button">上一页</button>
+        <span id="modelPageInfo" class="muted">第 1 / 1 页</span>
+        <button id="modelNextPage" class="secondary" type="button">下一页</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <div>
+          <h2>Run Status</h2>
+          <p class="muted">点「删除」可立刻从网页去掉这条记录；「清空已完成」一次清掉全部已完成项。</p>
+        </div>
+        <div class="actions dual-actions run-head-actions">
+          <button id="clearFinishedRuns" class="secondary" type="button">清空已完成</button>
+          <button id="clearAllRuns" type="button">清空全部显示</button>
+        </div>
+      </div>
+      <div class="row filters run-filters">
+        <label>
+          每页
+          <select id="runPageSize">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+            <option value="50">50</option>
+          </select>
+        </label>
+      </div>
+      <p id="runsMessage" class="muted"></p>
+      <div id="runs" class="runs"></div>
+      <div class="pager" id="runPager">
+        <button id="runPrevPage" class="secondary" type="button">上一页</button>
+        <span id="runPageInfo" class="muted">第 1 / 1 页</span>
+        <button id="runNextPage" class="secondary" type="button">下一页</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Full Flow Logs</h2>
+      <p class="muted">下方实时显示流程内容（与启动 dashboard 的 PowerShell 窗口同步）。完整文件也会备份到路径中。</p>
+      <div id="flowLogs" class="runs"></div>
+    </section>
+
+    <section class="card">
+      <h2>Performance Results</h2>
+      <p class="muted">表格就是要导出的结果。默认只保留每个 CPU、SDK、模型、模式和输入输出下最新的一次成功记录。删除会从 SQLite 历史里真正移除。</p>
+      <div class="row filters">
+        <label>
+          Result Filter
+          <input id="resultFilter" placeholder="CPU / model / SDK / status">
+        </label>
+        <label class="check-line">
+          <input id="latestOnly" type="checkbox" checked>
+          只看最新成功
+        </label>
+        <label>
+          每页
+          <select id="resultPageSize">
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+        </label>
+      </div>
+      <div class="actions">
+        <button id="exportVisibleCsv">导出当前表格</button>
+        <button id="deleteSelected" class="secondary">删除选中记录</button>
+        <button id="hideSelected" class="secondary">隐藏选中行</button>
+        <button id="restoreHidden" class="secondary">恢复隐藏行</button>
+      </div>
+      <p id="resultCount" class="muted"></p>
+      <p id="exportMessage" class="muted"></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th><input id="resultSelectAll" class="result-check" type="checkbox" aria-label="全选"></th>
+              <th>测试时间</th>
+              <th>CPU</th>
+              <th>SDK</th>
+              <th>Model</th>
+              <th>Mode</th>
+              <th>Prompt</th>
+              <th>Output</th>
+              <th>TTFT(s)</th>
+              <th>Token/s</th>
+              <th>E2E(s)</th>
+              <th>Memory(GB)</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="results"></tbody>
+        </table>
+      </div>
+      <div class="pager" id="resultPager">
+        <button id="resultPrevPage" class="secondary" type="button">上一页</button>
+        <span id="resultPageInfo" class="muted">第 1 / 1 页</span>
+        <button id="resultNextPage" class="secondary" type="button">下一页</button>
+      </div>
+      <details class="raw-export">
+        <summary>原始记录导出</summary>
+        <div class="actions">
+          <button id="exportSummaryCsv" class="secondary">Export Summary CSV</button>
+          <button id="exportRawCsv" class="secondary">Export Raw CSV</button>
+          <button id="exportCustomerJson" class="secondary">Export Customer JSON</button>
+        </div>
+      </details>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

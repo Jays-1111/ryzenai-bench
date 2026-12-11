@@ -1,0 +1,2 @@
+schema_version,data_source,record_type,created_at,published,sdk_version,oga_version,model_name,base_model,model_type,mode,platform,runner,test_type,profile,status,prompt_tokens,output_tokens,actual_prompt_tokens,actual_output_tokens,repeats,warmups,ttft_s,prefill_tps,decode_tps,e2e_s,memory_gb,run_id,attempt_id,stdout_log,stderr_log,flow_log,notes
+1,manual,raw_attempt,2026-08-10T17:40:00,false,1.8.0,0.14.0,amd/Qwen3-1.7B_rai_1.8.0_npu_16K,Qwen3-1.7B,llm,NPU,Strix Point,model_benchmark,performance,debug,pass,4096,128,4096,128,1,1,3.85,1062.88,16.52,11.54,4.31,,,,,manual smoke

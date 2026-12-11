@@ -1,0 +1,34 @@
+{
+  "version": "1.7.1",
+  "oga_version": "0.11.2",
+  "install_candidates": [
+    "components/ryzenai/1.7.1",
+    "components/ryzenai/1.7.1/sdk",
+    "C:/Program Files/RyzenAI/1.7.1"
+  ],
+  "conda_env": "ryzen-ai-1.7.1",
+  "llm_example_dir": "LLM/example",
+  "runners": {
+    "model_chat": {
+      "path": "LLM/example/model_chat.py",
+      "adapter": "model_chat_v171",
+      "case_types": ["functional"],
+      "modalities": ["text"],
+      "required": true
+    },
+    "model_benchmark": {
+      "path": "LLM/example/model_benchmark.exe",
+      "adapter": "model_benchmark_v171",
+      "case_types": ["performance"],
+      "modalities": ["text"],
+      "required": false
+    }
+  },
+  "collections": {
+    "hybrid": "https://huggingface.co/api/collections/amd/ryzen-ai-171-hybrid",
+    "npu_16k": "https://huggingface.co/api/collections/amd/ryzen-ai-171-npu-16k",
+    "npu_4k": "https://huggingface.co/api/collections/amd/ryzen-ai-171-npu-4k",
+    "npu_lfm2": "https://huggingface.co/api/collections/amd/ryzen-ai-171-npu-lfm2-models"
+  },
+  "breaking_changes": []
+}

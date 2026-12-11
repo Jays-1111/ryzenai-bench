@@ -1,0 +1,29 @@
+[
+  {
+    "name": "example-hybrid",
+    "local_path": "D:/ryzenai-models/Llama-2-7b-chat-hf-onnx-ryzenai-hybrid",
+    "family": "oga",
+    "execution_mode": "hybrid",
+    "compatible_sdk_versions": ["1.7", "1.7.1"],
+    "context_length": 16000,
+    "source": "huggingface"
+  },
+  {
+    "name": "example-token-fusion",
+    "local_path": "D:/ryzenai-models/Phi-3.5-mini-instruct-onnx-ryzenai-npu",
+    "family": "oga",
+    "execution_mode": "npu_token_fusion",
+    "compatible_sdk_versions": ["1.7", "1.7.1"],
+    "context_length": 16000,
+    "source": "huggingface"
+  },
+  {
+    "name": "example-full-fusion",
+    "local_path": "D:/ryzenai-models/example-full-fusion",
+    "family": "oga",
+    "execution_mode": "npu_full_fusion",
+    "compatible_sdk_versions": ["1.7", "1.7.1"],
+    "context_length": 4096,
+    "source": "huggingface"
+  }
+]

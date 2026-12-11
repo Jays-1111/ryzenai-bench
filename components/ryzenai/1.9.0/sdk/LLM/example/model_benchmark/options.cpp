@@ -1,0 +1,218 @@
+// Copyright (c) Microsoft Corporation. All rights reserved.
+// Licensed under the MIT License.
+
+#include "options.h"
+
+#include <cstdlib>
+#include <charconv>
+#include <fstream>
+#include <iostream>
+#include <iterator>
+#include <optional>
+#include <sstream>
+#include <stdexcept>
+#include <string>
+#include <string_view>
+#include <system_error>
+
+namespace benchmark {
+
+namespace {
+
+[[noreturn]] void PrintHelpAndExit(const char* program_name, int exit_code) {
+  const Options defaults{};
+  const auto default_prompt_num_tokens = std::get<size_t>(defaults.prompt_num_tokens_or_content);
+
+  std::ostringstream s;
+
+  s << "Usage: " << program_name << " -i <model path> <other options>\n"
+    << "  Options:\n"
+    << "    -i,--input_folder <path>\n"
+    << "      Path to the ONNX model directory to benchmark, compatible with onnxruntime-genai.\n"
+    << "    -e,--execution_provider <provider>\n"
+    << "      Execution provider to use. Valid values are: cpu, cuda, dml, NvTensorRtRtx, AMDGPU. Default: " << defaults.execution_provider << "\n"
+    << "    -b,--batch_size <number>\n"
+    << "      Number of sequences to generate in parallel. Default: " << defaults.batch_size << "\n"
+    << "    Prompt options:\n"
+    << "      -l,--prompt_length <number>\n"
+    << "        Number of tokens in the generated prompt. Default: " << default_prompt_num_tokens << "\n"
+    << "        When combined with --prompt or --prompt_file, the encoded prompt is truncated\n"
+    << "        to this many tokens (or all tokens, with a warning, if the prompt is shorter).\n"
+    << "      --prompt <prompt text>\n"
+    << "        Prompt text to use. Default: See --prompt_length.\n"
+    << "      --prompt_file <file containing prompt text>\n"
+    << "        Path to file containing prompt text to use. Default: See --prompt_length.\n"
+    << "      --use_random_tokens\n"
+    << "        Use random token IDs in [0, 99] per position instead of generating or encoding\n"
+    << "        a text prompt. Requires -l/--prompt_length (cannot be used with --prompt or\n"
+    << "        --prompt_file).\n"
+    << "      Note: --prompt, --prompt_file, and --use_random_tokens are mutually exclusive;\n"
+    << "        --use_random_tokens requires --prompt_length.\n"
+    << "    -g,--generation_length <number>\n"
+    << "      Number of tokens to generate. Default: " << defaults.num_tokens_to_generate << "\n"
+    << "    -r,--repetitions <number>\n"
+    << "      Number of times to repeat the benchmark. Default: " << defaults.num_iterations << "\n"
+    << "    -w,--warmup <number>\n"
+    << "      Number of warmup runs before benchmarking. Default: " << defaults.num_warmup_iterations << "\n"
+    << "    -ml,--max_length <number>\n"
+    << "      Max sequence length (prompt + output). Overrides genai_config.json.\n"
+    << "      Default: prompt_length + generation_length. Pass -1 to use config file value.\n"
+    << "    --reuse_generator\n"
+    << "      Reuse a single generator via RewindTo(0) instead of creating a new one per\n"
+    << "      iteration. Disabled by default.\n"
+    << "    --lora <name>\n"
+    << "      RyzenAI LoRA adapter. AIE2: file prefix in the model directory\n"
+    << "      ({name}_prefill.bin). Corelib: {name}_corelib.pb.bin in the model directory.\n"
+    << "      Pass \"base\" to clear the adapter. Omitted: the model is left as loaded.\n"
+    << "      Calls LoraCompute in the loaded RyzenAI provider DLL.\n"
+    << "    --profile_prefill\n"
+    << "      Enable ORT profiling for the prefill phase on the middle benchmark iteration.\n"
+    << "      Writes 'prefill_profile_<timestamp>.json'. Disabled by default.\n"
+    << "    --profile_generation\n"
+    << "      Enable ORT profiling for the token generation phase on the middle benchmark\n"
+    << "      iteration. Writes 'generation_profile_<timestamp>.json' (one file per generated\n"
+    << "      token). Disabled by default.\n"
+    << "      Middle iteration index (0-based) = num_iterations / 2.\n"
+    << "    -v,--verbose\n"
+    << "      Show more informational output.\n"
+    << "    -h,--help\n"
+    << "      Show this help message and exit.\n";
+
+  std::cerr << s.str();
+  std::exit(exit_code);
+}
+
+template <typename T>
+T ParseNumber(std::string_view s) {
+  T n;
+  const auto *s_begin = s.data(), *s_end = s.data() + s.size();
+  const auto [ptr, ec] = std::from_chars(s_begin, s_end, n);
+  if (ec != std::errc{} || ptr != s_end) {
+    throw std::runtime_error(std::string{"Failed to parse option value as number: "}.append(s));
+  }
+  return n;
+}
+
+std::string ReadFileContent(std::string_view file_path) {
+  // `file_path` is assumed to be a null-terminated string.
+  std::ifstream input_stream{file_path.data()};
+  if (!input_stream) {
+    throw std::runtime_error(std::string{"Failed to read file: "}.append(file_path));
+  }
+
+  std::istreambuf_iterator<char> input_begin{input_stream}, input_end{};
+  return std::string{input_begin, input_end};
+}
+
+void ValidateExecutionProvider(const std::string& provider) {
+  if (provider != "cpu" && provider != "cuda" && provider != "dml" && provider != "NvTensorRtRtx" &&
+      provider != "AMDGPU") {
+    throw std::runtime_error("Invalid execution provider: " + provider + ". Valid values are: cpu, cuda, dml, NvTensorRtRtx, AMDGPU");
+  }
+}
+
+void VerifyOptions(const Options& opts) {
+  if (opts.model_path.empty()) {
+    throw std::runtime_error("ONNX model directory path must be provided.");
+  }
+
+  // validate execution provider since it has a valid value
+  ValidateExecutionProvider(opts.execution_provider);
+}
+
+}  // namespace
+
+Options ParseOptionsFromCommandLine(int argc, const char* const* argv) {
+  const char* const program_name = argc > 0 ? argv[0] : "model_benchmark";
+  try {
+    Options opts{};
+
+    auto next_arg = [argc, argv](int& idx) {
+      if (idx + 1 >= argc) {
+        throw std::runtime_error("Option value not provided.");
+      }
+      return std::string_view{argv[++idx]};
+    };
+
+    // -l/--prompt_length is parsed separately from --prompt/--prompt_file so the two
+    // can be combined (truncate a text prompt to a given number of tokens).
+    std::optional<size_t> prompt_length{};
+    std::optional<std::string> prompt_content{};
+
+    for (int i = 1; i < argc; ++i) {
+      std::string_view arg{argv[i]};
+
+      if (arg == "-i" || arg == "--input_folder") {
+        opts.model_path = next_arg(i);
+      } else if (arg == "-e" || arg == "--execution_provider") {
+        opts.execution_provider = next_arg(i);
+      } else if (arg == "-b" || arg == "--batch_size") {
+        opts.batch_size = ParseNumber<size_t>(next_arg(i));
+      } else if (arg == "-l" || arg == "--prompt_length") {
+        prompt_length = ParseNumber<size_t>(next_arg(i));
+      } else if (arg == "--prompt") {
+        if (prompt_content.has_value())
+          throw std::runtime_error("--prompt and --prompt_file are mutually exclusive.");
+        prompt_content = std::string{next_arg(i)};
+      } else if (arg == "--prompt_file") {
+        if (prompt_content.has_value())
+          throw std::runtime_error("--prompt and --prompt_file are mutually exclusive.");
+        prompt_content = ReadFileContent(next_arg(i));
+      } else if (arg == "-g" || arg == "--generation_length") {
+        opts.num_tokens_to_generate = ParseNumber<size_t>(next_arg(i));
+      } else if (arg == "-r" || arg == "--repetitions") {
+        opts.num_iterations = ParseNumber<size_t>(next_arg(i));
+      } else if (arg == "-w" || arg == "--warmup") {
+        opts.num_warmup_iterations = ParseNumber<size_t>(next_arg(i));
+      } else if (arg == "-ml" || arg == "--max_length") {
+        opts.max_length = ParseNumber<int64_t>(next_arg(i));
+      } else if (arg == "--lora") {
+        opts.lora_name = std::string{next_arg(i)};
+      } else if (arg == "--reuse_generator") {
+        opts.reuse_generator = true;
+      } else if (arg == "--use_random_tokens") {
+        opts.use_random_tokens = true;
+      } else if (arg == "--profile_prefill") {
+        opts.profile_prefill = true;
+      } else if (arg == "--profile_generation") {
+        opts.profile_generation = true;
+      } else if (arg == "-v" || arg == "--verbose") {
+        opts.verbose = true;
+      } else if (arg == "-h" || arg == "--help") {
+        PrintHelpAndExit(program_name, 0);
+      } else {
+        throw std::runtime_error(std::string{"Unknown option: "}.append(arg));
+      }
+    }
+
+    // Reconcile the prompt source. A text prompt takes precedence; if -l is also
+    // given it becomes a token-truncation length. Otherwise -l alone selects the
+    // synthetic (generated) prompt of that many tokens.
+    if (prompt_content.has_value()) {
+      opts.prompt_num_tokens_or_content = std::move(*prompt_content);
+      if (prompt_length.has_value()) {
+        opts.prompt_truncate_tokens = *prompt_length;
+      }
+    } else if (prompt_length.has_value()) {
+      opts.prompt_num_tokens_or_content = *prompt_length;
+    }
+
+    if (opts.use_random_tokens) {
+      if (prompt_content.has_value()) {
+        throw std::runtime_error("--use_random_tokens cannot be used with --prompt or --prompt_file.");
+      }
+      if (!prompt_length.has_value()) {
+        throw std::runtime_error("--use_random_tokens requires -l/--prompt_length.");
+      }
+    }
+
+    VerifyOptions(opts);
+
+    return opts;
+  } catch (const std::exception& e) {
+    std::cerr << "Error: " << e.what() << "\n";
+    PrintHelpAndExit(program_name, 1);
+  }
+}
+
+}  // namespace benchmark

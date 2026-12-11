@@ -1,0 +1,20 @@
+{
+  "version": "1.7.1",
+  "install_path": "C:/Program Files/RyzenAI/1.7.1",
+  "conda_env": "ryzen-ai-1.7.1",
+  "oga_version": "0.11.2",
+  "llm_example_dir": "LLM/example",
+  "runners": {
+    "model_benchmark": "LLM/example/model_benchmark.exe",
+    "model_chat": "LLM/example/model_chat.py"
+  },
+  "model_collections": [
+    "https://huggingface.co/collections/amd/ryzen-ai-171-hybrid",
+    "https://huggingface.co/collections/amd/ryzen-ai-171-npu-16k",
+    "https://huggingface.co/collections/amd/ryzen-ai-171-npu-4k"
+  ],
+  "known_breaking_changes": [
+    "RyzenAI 1.7/1.7.1 OGA models should use the 1.7 generation model collections.",
+    "Full Fusion NPU models are limited to 4096 total input plus output tokens."
+  ]
+}

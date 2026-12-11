@@ -1,0 +1,51 @@
+{
+  "version": "1.9.0",
+  "oga_version": "0.18.0",
+  "install_candidates": [
+    "components/ryzenai/1.9.0",
+    "components/ryzenai/1.9.0/sdk",
+    "C:/Program Files/RyzenAI/1.9.0",
+    "C:/Program Files/RyzenAI/ryzen-ai-1.9.0"
+  ],
+  "conda_env": "ryzen-ai-1.9.0",
+  "llm_example_dir": "LLM/example",
+  "runners": {
+    "model_chat": {
+      "path": "LLM/example/model_chat.py",
+      "adapter": "model_chat_v190",
+      "case_types": ["functional"],
+      "modalities": ["text"],
+      "required": true
+    },
+    "model_benchmark": {
+      "path": "LLM/example/model_benchmark.exe",
+      "adapter": "model_benchmark_v190",
+      "case_types": ["performance"],
+      "modalities": ["text"],
+      "required": false
+    },
+    "vlm_run": {
+      "path": "LLM/example/vlm/vlm_run.py",
+      "adapter": "vlm_run_v190",
+      "case_types": ["functional"],
+      "modalities": ["text", "image"],
+      "required": false
+    },
+    "vlm_benchmark": {
+      "path": "LLM/example/vlm/vlm_benchmark.py",
+      "adapter": "vlm_benchmark_v190",
+      "case_types": ["performance"],
+      "modalities": ["text", "image"],
+      "required": false
+    }
+  },
+  "collections": {
+    "npu": "https://huggingface.co/api/collections/amd/ryzen-ai-190-npu",
+    "hybrid": "https://huggingface.co/api/collections/amd/ryzen-ai-180-hybrid"
+  },
+  "breaking_changes": [
+    "NPU models from earlier releases are not compatible with 1.9.0",
+    "OGA runtime updated to 0.18.0",
+    "model_benchmark prompt_file and -l are mutually exclusive"
+  ]
+}
