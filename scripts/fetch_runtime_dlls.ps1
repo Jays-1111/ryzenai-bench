@@ -51,29 +51,43 @@ foreach ($candidate in $sdkCandidates) {
     $missing = @($needed | Where-Object { -not (Test-Path (Join-Path $dest $_)) })
 }
 
-# Fallback: GitHub Release asset.
-$assetName = "ryzenai-$Version-runtime-dlls.zip"
+# Fallback: GitHub Release assets (individual DLLs or zip).
 $tmpDir = Join-Path $env:TEMP "ryzenai-bench-runtime"
-$zipPath = Join-Path $tmpDir $assetName
 New-Item -ItemType Directory -Force -Path $tmpDir | Out-Null
-
-Write-Host "Downloading $assetName from GitHub release $Tag ..."
+Write-Host "Downloading runtime DLLs from GitHub release $Tag ..."
 $api = "https://api.github.com/repos/$Repo/releases/tags/$Tag"
 $release = Invoke-RestMethod -Uri $api -Headers @{ "User-Agent" = "ryzenai-bench" }
-$asset = $release.assets | Where-Object { $_.name -eq $assetName } | Select-Object -First 1
-if (-not $asset) {
-    throw "Release asset not found: $assetName (tag=$Tag). Install RyzenAI SDK and re-run with -SdkDir, or wait for the runtime release."
+if (-not $release.assets) {
+    throw "Release $Tag has no assets. Install RyzenAI SDK and re-run with -SdkDir."
 }
 
-Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $zipPath -UseBasicParsing
-Expand-Archive -Path $zipPath -DestinationPath $tmpDir -Force
 foreach ($name in $needed) {
-    $src = Get-ChildItem $tmpDir -Recurse -Filter $name | Select-Object -First 1
-    if (-not $src) {
-        throw "Zip missing $name"
+    if (Test-Path (Join-Path $dest $name)) { continue }
+    $asset = $release.assets | Where-Object { $_.name -eq $name } | Select-Object -First 1
+    if ($asset) {
+        $out = Join-Path $dest $name
+        Write-Host "Downloading $name ($([math]::Round($asset.size/1MB,1)) MB) ..."
+        Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $out -UseBasicParsing
+        continue
     }
-    Copy-Item $src.FullName (Join-Path $dest $name) -Force
-    Write-Host "Installed $name"
+}
+
+$stillMissing = @($needed | Where-Object { -not (Test-Path (Join-Path $dest $_)) })
+if ($stillMissing.Count) {
+    $zipAsset = $release.assets | Where-Object { $_.name -like "*.zip" } | Select-Object -First 1
+    if (-not $zipAsset) {
+        throw "Missing $($stillMissing -join ', ') and no zip asset on release $Tag."
+    }
+    $zipPath = Join-Path $tmpDir $zipAsset.name
+    Write-Host "Downloading $($zipAsset.name) ..."
+    Invoke-WebRequest -Uri $zipAsset.browser_download_url -OutFile $zipPath -UseBasicParsing
+    Expand-Archive -Path $zipPath -DestinationPath $tmpDir -Force
+    foreach ($name in $stillMissing) {
+        $src = Get-ChildItem $tmpDir -Recurse -Filter $name | Select-Object -First 1
+        if (-not $src) { throw "Release package missing $name" }
+        Copy-Item $src.FullName (Join-Path $dest $name) -Force
+        Write-Host "Installed $name"
+    }
 }
 
 Write-Host "Runtime DLLs ready under $dest"
