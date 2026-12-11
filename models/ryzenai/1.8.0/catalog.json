@@ -1,0 +1,1286 @@
+{
+  "models": [
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 24,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:38:26.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.1-8B_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.1-8B_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 29,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:38:53.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-1B_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-1B_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 32,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:39:18.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-1B-Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-1B-Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 12,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:39:59.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-3B_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-3B_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 27,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:40:34.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-3B-Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-3B-Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 21,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:41:36.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Meta-Llama-3-8B_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Meta-Llama-3-8B_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 23,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:42:35.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Meta-Llama-3.1-8B-Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Meta-Llama-3.1-8B-Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 17,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:43:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Mistral-7B-Instruct-v0.2_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.2_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 28,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:44:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Mistral-7B-Instruct-v0.3_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.3_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 17,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:45:26.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Phi-3.5-mini-instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Phi-3.5-mini-instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 16,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:46:04.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Phi-4-mini-instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Phi-4-mini-instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 18,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:46:27.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen-2.5_1.5B_Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen-2.5_1.5B_Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 17,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:46:40.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-0.5B-Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-0.5B-Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:47:32.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-7B-Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-7B-Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 16,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:47:49.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-Coder-1.5B-Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-Coder-1.5B-Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:48:36.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-Coder-7B-Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-Coder-7B-Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 18,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:49:04.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5_3B_Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5_3B_Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 18,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:49:30.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-1.7B_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-1.7B_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 23,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:50:07.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-4B_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-4B_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 24,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:51:05.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-8B_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-8B_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 18,
+      "execution_mode": "hybrid",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:51:15.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__SmolLM2-135M-Instruct_rai_1.8.0_hybrid",
+      "model_type": "llm",
+      "repo_id": "amd/SmolLM2-135M-Instruct_rai_1.8.0_hybrid",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "last_modified": "2026-07-22T22:39:38.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Gemma-3-4b_rai_1.8.0_npu_16K",
+      "model_type": "vlm",
+      "repo_id": "amd/Gemma-3-4b_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "vlm_run",
+        "vlm_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 30,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:46:58.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.1-8B_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.1-8B_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 33,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:51:46.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-1B-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-1B-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 24,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:52:35.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-1B_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-1B_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 26,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:53:45.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-3B-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-3B-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 17,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:55:26.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-3B_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-3B_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 29,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T22:57:56.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Meta-Llama-3-8B_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Meta-Llama-3-8B_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:01:30.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Meta-Llama-3.1-8B-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Meta-Llama-3.1-8B-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 30,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:09:15.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Mistral-7B-Instruct-v0.3_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.3_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:12:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Phi-3.5-mini-instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Phi-3.5-mini-instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 18,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:14:47.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Phi-4-mini-instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Phi-4-mini-instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 18,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:16:43.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen-2.5_1.5B_Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen-2.5_1.5B_Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 18,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:17:45.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-0.5B-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-0.5B-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 22,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:19:44.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-7B-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-7B-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:22:43.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-Coder-1.5B-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-Coder-1.5B-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 27,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:24:55.000Z",
+      "likes": 1,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-Coder-7B-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-Coder-7B-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 18,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:28:26.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5_3B_Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5_3B_Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:30:06.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-1.7B_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-1.7B_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 22,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:31:51.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-4B_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-4B_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 24,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:34:43.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-8B_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-8B_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:40:01.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__SmolLM2-135M-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/SmolLM2-135M-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 17,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "last_modified": "2026-07-22T23:41:57.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__VideoChat-Flash-Qwen2_5-7B_InternVideo2-1B_rai_1.8.0_npu_16K",
+      "model_type": "vlm",
+      "repo_id": "amd/VideoChat-Flash-Qwen2_5-7B_InternVideo2-1B_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "vlm_run",
+        "vlm_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 25,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-22T23:45:59.000Z",
+      "likes": 1,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__gpt-oss-20B_eager_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/gpt-oss-20B_eager_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 19,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:35:17.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Mistral-7B-Instruct-v0.2_rai_1.8.0_npu_16K",
+      "model_type": "llm",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.2_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 54,
+      "execution_mode": "npu_token_fusion",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "last_modified": "2026-07-24T16:46:14.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-VL-4B-Instruct_rai_1.8.0_npu_16K",
+      "model_type": "vlm",
+      "repo_id": "amd/Qwen3-VL-4B-Instruct_rai_1.8.0_npu_16K",
+      "supported_runners": [
+        "vlm_run",
+        "vlm_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 32,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:19:11.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-1B-Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-1B-Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 31,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:20:11.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-1B_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-1B_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 31,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:21:24.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-3B-Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-3B-Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 18,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:23:26.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.2-3B_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.2-3B_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 29,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:25:59.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Meta-Llama-3-8B_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Meta-Llama-3-8B_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 20,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:29:47.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Meta-Llama-3.1-8B-Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Meta-Llama-3.1-8B-Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 18,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:34:04.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Mistral-7B-Instruct-v0.2_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.2_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 32,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:37:39.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Mistral-7B-Instruct-v0.3_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.3_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 22,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:41:22.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Phi-3.5-mini-instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Phi-3.5-mini-instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 18,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:43:57.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Phi-4-mini-instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Phi-4-mini-instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 23,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:45:44.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen-2.5_1.5B_Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen-2.5_1.5B_Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 27,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:46:41.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-0.5B-Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-0.5B-Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 17,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:48:24.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-7B-Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-7B-Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 20,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:51:24.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-Coder-1.5B-Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-Coder-1.5B-Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 22,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:53:31.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5-Coder-7B-Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5-Coder-7B-Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 21,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:57:08.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen2.5_3B_Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen2.5_3B_Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 22,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T04:58:52.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-1.7B_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-1.7B_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 22,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:00:37.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-4B_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-4B_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 22,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:03:42.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Qwen3-8B_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Qwen3-8B_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 19,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:06:39.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__SmolLM2-135M-Instruct_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/SmolLM2-135M-Instruct_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 27,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:06:59.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__embeddinggemma-300m_npu_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/embeddinggemma-300m_npu_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 17,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:07:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__neutts-air_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/neutts-air_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 27,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:08:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__neutts-nano_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/neutts-nano_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 25,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:10:21.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__translategemma-4b-it_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/translategemma-4b-it_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 35,
+      "execution_mode": "npu_full_fusion",
+      "input_modalities": [
+        "text"
+      ],
+      "last_modified": "2026-07-23T05:29:34.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.8.0\\amd__Llama-3.1-8B_rai_1.8.0_npu_4K",
+      "model_type": "llm",
+      "repo_id": "amd/Llama-3.1-8B_rai_1.8.0_npu_4K",
+      "supported_runners": [
+        "model_chat",
+        "model_benchmark"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

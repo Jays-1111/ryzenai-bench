@@ -1,0 +1,1025 @@
+{
+  "models": [
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-30T23:25:26.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-4-mini-instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Phi-4-mini-instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:14:25.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__CodeLlama-7b-Instruct-hf_rai_1.7.1_hybrid",
+      "repo_id": "amd/CodeLlama-7b-Instruct-hf_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:15:09.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Llama-8B_rai_1.7.1_hybrid",
+      "repo_id": "amd/DeepSeek-R1-Distill-Llama-8B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:15:27.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Qwen-1.5B_rai_1.7.1_hybrid",
+      "repo_id": "amd/DeepSeek-R1-Distill-Qwen-1.5B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:16:12.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Qwen-7B_rai_1.7.1_hybrid",
+      "repo_id": "amd/DeepSeek-R1-Distill-Qwen-7B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:16:45.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-2-7b-chat-hf_rai_1.7.1_hybrid",
+      "repo_id": "amd/Llama-2-7b-chat-hf_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:17:20.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-2-7b-hf_rai_1.7.1_hybrid",
+      "repo_id": "amd/Llama-2-7b-hf_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:18:10.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.1-8B_rai_1.7.1_hybrid",
+      "repo_id": "amd/Llama-3.1-8B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:18:21.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-1B_rai_1.7.1_hybrid",
+      "repo_id": "amd/Llama-3.2-1B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:18:34.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-1B-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Llama-3.2-1B-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:18:57.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-3B_rai_1.7.1_hybrid",
+      "repo_id": "amd/Llama-3.2-3B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:19:20.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-3B-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Llama-3.2-3B-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:19:58.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Meta-Llama-3-8B_rai_1.7.1_hybrid",
+      "repo_id": "amd/Meta-Llama-3-8B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:20:36.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Meta-Llama-3.1-8B-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Meta-Llama-3.1-8B-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:21:09.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.1_rai_1.7.1_hybrid",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.1_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:21:41.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.2_rai_1.7.1_hybrid",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.2_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:22:12.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.3_rai_1.7.1_hybrid",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.3_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:22:44.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-v0.3_rai_1.7.1_hybrid",
+      "repo_id": "amd/Mistral-7B-v0.3_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:23:06.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-3-mini-128k-instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Phi-3-mini-128k-instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:23:25.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-3-mini-4k-instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Phi-3-mini-4k-instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:23:47.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-3.5-mini-instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Phi-3.5-mini-instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:24:32.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-4-mini-reasoning_rai_1.7.1_hybrid",
+      "repo_id": "amd/Phi-4-mini-reasoning_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:24:48.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen-2.5_1.5B_Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen-2.5_1.5B_Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:25:03.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2-1.5B_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen2-1.5B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:25:40.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2-7B_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen2-7B_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:25:48.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-0.5B-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen2.5-0.5B-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:26:27.000Z",
+      "likes": 1,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-7B-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen2.5-7B-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:26:35.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-0.5B-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen2.5-Coder-0.5B-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:26:47.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-1.5B-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen2.5-Coder-1.5B-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:27:23.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-7B-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen2.5-Coder-7B-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T00:27:45.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5_3B_Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/Qwen2.5_3B_Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T19:40:45.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__SmolLM-135M-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/SmolLM-135M-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "hybrid",
+      "context_limit": 16000,
+      "downloads": 0,
+      "execution_mode": "hybrid",
+      "last_modified": "2026-03-31T19:40:52.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__SmolLM2-135M-Instruct_rai_1.7.1_hybrid",
+      "repo_id": "amd/SmolLM2-135M-Instruct_rai_1.7.1_hybrid"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 10,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:16:39.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__CodeLlama-7b-Instruct-hf_rai_1.7.1_npu_16K",
+      "repo_id": "amd/CodeLlama-7b-Instruct-hf_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 10,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:23:09.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Llama-8B_rai_1.7.1_npu_16K",
+      "repo_id": "amd/DeepSeek-R1-Distill-Llama-8B_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 7,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:27:27.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Qwen-1.5B_rai_1.7.1_npu_16K",
+      "repo_id": "amd/DeepSeek-R1-Distill-Qwen-1.5B_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 14,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:31:28.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Qwen-7B_rai_1.7.1_npu_16K",
+      "repo_id": "amd/DeepSeek-R1-Distill-Qwen-7B_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 6,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:38:41.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.1-8B_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Llama-3.1-8B_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 11,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:43:19.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-1B-Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Llama-3.2-1B-Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 9,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:44:58.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-1B_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Llama-3.2-1B_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 10,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:47:30.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-3B-Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Llama-3.2-3B-Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 7,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:50:39.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-3B_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Llama-3.2-3B_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 10,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T00:55:09.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Meta-Llama-3.1-8B-Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Meta-Llama-3.1-8B-Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 6,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:00:19.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.1_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.1_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 6,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:05:45.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.2_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.2_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 10,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:11:28.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.3_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.3_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 7,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:16:44.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-v0.3_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Mistral-7B-v0.3_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 8,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:20:36.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-3-mini-128k-instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Phi-3-mini-128k-instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 8,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:23:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-3.5-mini-instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Phi-3.5-mini-instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 16,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:27:44.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-4-mini-instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Phi-4-mini-instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 7,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:31:35.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-4-mini-reasoning_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Phi-4-mini-reasoning_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 9,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:34:54.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen-2.5_1.5B_Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen-2.5_1.5B_Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 10,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:36:47.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2-1.5B_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen2-1.5B_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 8,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:41:21.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2-7B_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen2-7B_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 8,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:44:18.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-0.5B-Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen2.5-0.5B-Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 12,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:47:44.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-7B-Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen2.5-7B-Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 6,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:50:08.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-0.5B-Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen2.5-Coder-0.5B-Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 14,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:51:42.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-1.5B-Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen2.5-Coder-1.5B-Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 17,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:55:18.000Z",
+      "likes": 1,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-7B-Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen2.5-Coder-7B-Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_16k",
+      "context_limit": 16000,
+      "downloads": 12,
+      "execution_mode": "npu_token_fusion",
+      "last_modified": "2026-03-31T01:59:09.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5_3B_Instruct_rai_1.7.1_npu_16K",
+      "repo_id": "amd/Qwen2.5_3B_Instruct_rai_1.7.1_npu_16K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 8,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:16:08.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__CodeLlama-7b-Instruct-hf_rai_1.7.1_npu_4K",
+      "repo_id": "amd/CodeLlama-7b-Instruct-hf_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 8,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:20:37.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Llama-8B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/DeepSeek-R1-Distill-Llama-8B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 14,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:22:44.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Qwen-1.5B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/DeepSeek-R1-Distill-Qwen-1.5B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 9,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:25:08.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__DeepSeek-R1-Distill-Qwen-7B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/DeepSeek-R1-Distill-Qwen-7B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 6,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:28:32.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-2-7b-chat-hf_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Llama-2-7b-chat-hf_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 7,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:33:06.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-2-7b-hf_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Llama-2-7b-hf_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 10,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:37:09.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.1-8B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Llama-3.1-8B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 18,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:40:05.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-1B-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Llama-3.2-1B-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 8,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:41:03.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-1B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Llama-3.2-1B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 11,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:42:35.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-3B-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Llama-3.2-3B-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 10,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:44:29.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Llama-3.2-3B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Llama-3.2-3B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 9,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:47:31.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Meta-Llama-3-8B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Meta-Llama-3-8B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 7,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:51:52.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Meta-Llama-3.1-8B-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Meta-Llama-3.1-8B-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 7,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:55:15.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.1_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.1_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 7,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T00:58:56.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.2_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.2_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 9,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:02:20.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-Instruct-v0.3_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Mistral-7B-Instruct-v0.3_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 9,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:05:39.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Mistral-7B-v0.3_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Mistral-7B-v0.3_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 8,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:09:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-3-mini-128k-instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Phi-3-mini-128k-instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 6,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:11:21.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-3-mini-4k-instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Phi-3-mini-4k-instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 19,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:13:42.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-3.5-mini-instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Phi-3.5-mini-instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 18,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:15:55.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-4-mini-instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Phi-4-mini-instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 8,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:17:59.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Phi-4-mini-reasoning_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Phi-4-mini-reasoning_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 10,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:19:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen-2.5_1.5B_Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen-2.5_1.5B_Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 8,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:20:41.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2-1.5B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen2-1.5B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 8,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:23:30.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2-7B_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen2-7B_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 13,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:26:18.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-0.5B-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen2.5-0.5B-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 18,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:28:22.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-7B-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen2.5-7B-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 8,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:30:33.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-0.5B-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen2.5-Coder-0.5B-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 6,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:31:19.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-1.5B-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen2.5-Coder-1.5B-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 11,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:33:52.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5-Coder-7B-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen2.5-Coder-7B-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 9,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T01:36:52.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen2.5_3B_Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/Qwen2.5_3B_Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 7,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T19:40:55.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__SmolLM-135M-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/SmolLM-135M-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 14,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T19:41:50.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__SmolLM2-135M-Instruct_rai_1.7.1_npu_4K",
+      "repo_id": "amd/SmolLM2-135M-Instruct_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 21,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T20:12:09.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__gemma-3-4b-it_rai_1.7.1_npu_4K",
+      "repo_id": "amd/gemma-3-4b-it_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_4k",
+      "context_limit": 4096,
+      "downloads": 26,
+      "execution_mode": "npu_full_fusion",
+      "last_modified": "2026-03-31T20:30:59.000Z",
+      "likes": 1,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__gpt-oss-20b_rai_1.7.1_npu_4K",
+      "repo_id": "amd/gpt-oss-20b_rai_1.7.1_npu_4K"
+    },
+    {
+      "collection": "npu_lfm2",
+      "context_limit": null,
+      "downloads": 37,
+      "execution_mode": "npu_lfm2",
+      "last_modified": "2026-04-19T03:20:21.000Z",
+      "likes": 1,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__LFM2-1.2B-ONNX_rai_1.7.1",
+      "repo_id": "amd/LFM2-1.2B-ONNX_rai_1.7.1"
+    },
+    {
+      "collection": "npu_lfm2",
+      "context_limit": null,
+      "downloads": 8,
+      "execution_mode": "npu_lfm2",
+      "last_modified": "2026-04-19T03:19:46.000Z",
+      "likes": 0,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__LFM2.5-1.2B-Thinking-ONNX_rai_1.7.1",
+      "repo_id": "amd/LFM2.5-1.2B-Thinking-ONNX_rai_1.7.1"
+    },
+    {
+      "collection": "npu_lfm2",
+      "context_limit": null,
+      "downloads": 31,
+      "execution_mode": "npu_lfm2",
+      "last_modified": "2026-04-19T03:18:04.000Z",
+      "likes": 1,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__LFM2-2.6B-ONNX_rai_1.7.1",
+      "repo_id": "amd/LFM2-2.6B-ONNX_rai_1.7.1"
+    },
+    {
+      "collection": "qwen3_legacy_1.7_hybrid",
+      "context_limit": 16000,
+      "downloads": null,
+      "execution_mode": "hybrid",
+      "last_modified": null,
+      "likes": null,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen3-1.7B-awq-quant-onnx-hybrid",
+      "repo_id": "amd/Qwen3-1.7B-awq-quant-onnx-hybrid"
+    },
+    {
+      "collection": "qwen3_legacy_1.7_hybrid",
+      "context_limit": 16000,
+      "downloads": null,
+      "execution_mode": "hybrid",
+      "last_modified": null,
+      "likes": null,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen3-4B-awq-quant-onnx-ryzenai-1.7-hybrid",
+      "repo_id": "amd/Qwen3-4B-awq-quant-onnx-ryzenai-1.7-hybrid"
+    },
+    {
+      "collection": "qwen3_legacy_1.7_hybrid",
+      "context_limit": 16000,
+      "downloads": null,
+      "execution_mode": "hybrid",
+      "last_modified": null,
+      "likes": null,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen3-8B-awq-quant-onnx-ryzenai-1.7-hybrid",
+      "repo_id": "amd/Qwen3-8B-awq-quant-onnx-ryzenai-1.7-hybrid"
+    },
+    {
+      "collection": "qwen3_legacy_1.7_hybrid",
+      "context_limit": 16000,
+      "downloads": null,
+      "execution_mode": "hybrid",
+      "last_modified": null,
+      "likes": null,
+      "local_dir": "models\\ryzenai\\1.7.1\\amd__Qwen3-14B-onnx-ryzenai-1.7-hybrid",
+      "repo_id": "amd/Qwen3-14B-onnx-ryzenai-1.7-hybrid"
+    }
+  ],
+  "schema_version": "1.0"
+}

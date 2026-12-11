@@ -15,7 +15,9 @@ __pycache__/
 *.swp
 
 # Heavy local artifacts (never commit)
-models/ryzenai/**/
+models/ryzenai/**
+!models/ryzenai/
+!models/ryzenai/*/
 !models/ryzenai/*/catalog.json
 !models/ryzenai/*/catalog.md
 outputs/**
